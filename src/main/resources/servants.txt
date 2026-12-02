@@ -1,4 +1,4 @@
-Mash Kyrielight, C, D, C, A, B, B+++, 1.png
+﻿Mash Kyrielight, C, D, C, A, B, B+++, 1.png
 Mash Kyrielight, C, D, C, A, B, B+++, 1.1.png
 Mash Kyrielight, C, D, C, A, B, B+++, 1.2.png
 Mash Kyrielight, C, D, C, A, B, B+++, 1.3.png
@@ -355,3 +355,133 @@ Ashiya Douman, C, E, B, D, EX, B, 297.1.png
 Watanabe-no-Tsuna, B+, A+, B, C, C, B, 298.png
 Ibuki-Douji, A+, C, D, C, EX, A+, 299.png
 Vritra, A, A, D, C, A, EX, 300.png
+Karna (Santa), B, EX, C, A, D, A, 301.png
+Senji Muramasa, B, D, B, A, E, A+, 302.png
+Taira-no-Kagekiyo, D, A+, B, A, B, B+, 303.png
+Kiichi Hogen, D, A+, B, C, EX, A+, 304.png
+Amor (Caren), C-, B-, A-, A+, C-, EX, 305.png
+Galatea, A, E, C+, EX, B+, A+, 306.png
+Miss Crane, E, D+, D, E, C+, EX, 307.png
+Mysterious Idol X (Alter), C, B, A, C, B+, B, 308.png
+Morgan, C, B, B, E, A+, EX, 309.png
+Barghest, B+, A, C, A, C, B+, 310.png
+Baobhan Sith, A, A, D, C, B, E, 311.png
+Mélusine, C, B, B, A+, A+, A+, 312.png
+Percival, B, B, C, B, D, B, 313.png
+Percival, B, B, C, B, D, B, 313.1.png
+Koyanskaya of Light, D, A, A, A, A, A, 314.png
+Habetrot, E, B, A+, D, C, B, 315.png
+Oberon, D, A+, EX, D, A, EX, 316.png
+Okita Souji Alter (Saber), A, B, D, B, B, A, 317.png
+Anastasia & Viy, D++, B, C, E, C, B, 318.png
+Charlotte Corday (Caster), E, D, A, E, C++, A, 319.png
+Leonardo da Vinci (Ruler), D, B, A+, C, A, B, 320.png
+Kama (Avenger), B, A, D, C+, EX, EX, 321.png
+Caenis (Rider), C, A, A, B+, D, B, 322.png
+Sei Shounagon (Berserker), C, B, A, D, E, D++, 323.png
+Jacques de Molay, B+, D, C, A+, EX, A, 324.png
+Zenobia, A, A, C, B+, D, B, 325.png
+Elisabeth Báthory (Cinderella), D, A, A+, E, B, C, 326.png
+Izumo-no-Okuni, D, C+, A, D, B, B, 327.png
+Mysterious Ranmaru X, B, B, C, D, C, C, 328.png
+Sakamoto Ryouma (Lancer), B, B+, A-, C, C, EX, 329.png
+Martha (Santa), C, C, A+, D, A, C+, 330.png
+Taigong Wang, D, A, A+, C, EX, A+, 331.png
+Dobrynya Nikitich, A+, B, A+, C, C, B, 332.png
+Beast IV, A, B, E, A, EX, EX, 333.png
+Koyanskaya of Dark, A, C, A, D, A, EX, 334.png
+Hephaistíon, B, C, D, C, A+, B++, 335.png
+Manannan mac Lir (Bazett), A, B, D, B, EX, EX, 336.png
+Hai Bà Trưng, B, A, B, C, A, B, 337.png
+Taisui Xingjun, A, D, D, EX, B, EX, 338.png
+Super Bunyan, C, C, E, B, C, C, 339.png
+Daikokuten, E, D, A, E, A, C, 340.png
+Mary Anning, B, C, E, C, D, C, 341.png
+Kōnstantînos XI, C, C, C, A, D, EX, 342.png
+Charlemagne, A, B, A, C, A, A+, 343.png
+Charlemagne, A, B, A, C, A, A+, 343.1.png
+Roland, A, B, B, A+, C, A, 344.png
+Kriemhild, C++, C, EX, D, A, A, 345.png
+James Moriarty, C, B, A+, C+, B, EX, 346.png
+Don Quixote, C, C, EX, C, C, EX, 347.png
+Zhang Jue, E, D, A, E, A+, A, 348.png
+Kyokutei Bakin, C, B+, C-, C, B+, A, 349.png
+Minamoto-no-Tametomo, A, B, EX, B++, D, A, 350.png
+Archetype: EARTH, B, B, B, B, A, EX, 351.png
+Xu Fu, E, D, B, D, A+, B, 352.png
+Lady Avalon, E, C, A, E, A++, A, 353.png
+Gareth (Saber), C+, A, D, C+, D, B, 354.png
+Ibuki-Douji (Berserker), B+, C, C, B, EX, B+, 355.png
+Utsumi Erice (Avenger), C, B, E, C, C, D, 356.png
+Scáthach-Skadi (Ruler), E, D, A+, C, EX, A, 357.png
+Wu Zetian (Caster), D, D, EX, C, A, B, 358.png
+Thrúd, D, A, B, C, A+, B, 359.png
+Hildr, D, A, B, C, A+, B, 360.png
+Ortlinde, D, A, B, C, A+, B, 361.png
+Sen-no-Rikyu, C+, C, B-, C, B, C, 362.png
+Yamanami Keisuke, D, C, D, C, E, D, 363.png
+Iyo, D, B++, C, C, B, C, 364.png
+Huyan Zhuo, C+, A, D, C, D, B, 365.png
+Huang Feihu, A, B, B, A, D, B, 366.png
+Elisa the Nine-Tattooed Dragon, D, B, EX, D, B, EX, 367.png
+Britomart, C, C, B+, A+, B, B, 368.png
+Grigori Rasputin, B, B, D, C, D, A, 369.png
+Nitocris (Alter), D, B, EX, D, EX, A, 370.png
+Tezcatlipoca, A, A, C, A, A, B, 371.png
+Tlāloc, C, C, E, C, B, D, 372.png
+Kukulcan, C, B, A, C, EX, B++, 373.png
+Pope Johanna, D, C, EX, C, A, EX, 374.png
+Takasugi Shinsaku, D, B, B-, D, C, B+, 375.png
+Larva/Tiamat, C, D, EX, C, A, EX, 376.png
+Sodom's Beast/Draco, B, A, D, B+, A, B, 377.png
+Locusta, E, E, EX, E+, D, A, 378.png
+Sétanta, B+, B, A, C, C, B, 379.png
+Kashin Koji, D, B, A, D, B+, B, 380.png
+Bhīma, A+, A+, C, A, B, C, 381.png
+Duryodhana, A+, D, A, B, B, B, 382.png
+Durgā, EX, B+, C, B, EX, EX, 383.png
+Medusa, A+, C, E, C, A, A, 384.png
+Aesc the Rain Witch, C, B, E, C, EX, A++, 385.png
+Altria Caster, B, B, B, C, A, A+, 386.png
+Suzuka Gozen (Vacay), C, A, B, D, A, A, 387.png
+Chloe von Einzbern, D, B, C, A, C, B++, 388.png
+Cnoc na Riabh Yaraändoo, C, C, C, B, A+, EX, 389.png
+Mélusine Ondine, C, EX, A+, B, B, B, 390.png
+UDK-Barghest, A+, C, A, B, C, B+, 391.png
+Baobhan Sith, C, C, C, A, A, A, 392.png
+Wandjina, A+, A, B, B, B, B+, 393.png
+Ptolemaîos, B, C, A++, A, A, A+, 394.png
+Sugitani Zenjubou, D, C+, E, EX, D, C, 395.png
+Thēseus, B, A, A+, A, C, C, 396.png
+Takeda Harunobu, B+, C+, C, B+, C+, B, 397.png
+Nagakura Shinpachi, B+, C, B, B, E, C, 398.png
+Saika Magoichi, C, B, C, D, D, C, 399.png
+Uesugi Kenshin, B, A, C, C, B, A, 400.png
+Nemo (Santa), B, B, EX, C, B, B, 401.png
+Yamato Takeru, A, B, A, C, A+, EX, 402.png
+Minamoto-no-Raikou/Ushi Gozen, A, C, C, B+, A+, B, 403.png
+Yui Shousetsu, E, C, B+, E, A, C+, 404.png
+Miyamoto Iori, C, A, B, C, B, ?, 405.png
+Andromeda, B, B, A, B, C, C, 406.png
+Marie Antoinette (Alter), B, C, B+, A+, B, A, 407.png
+Hassan of the Shining Star, C, A+, A+, D, C, B, 408.png
+Monte Cristo, B, A+, ?, B, B, A, 409.png
+Alessandro di Cagliostro, D, D, A, C, B+, B, 410.png
+E-Flare Marie, A, A, A+, B, A++, B, 411.png
+E-Aqua Marie, B, B, A, A+, A++, A+, 412.png
+Aozaki Aoko, D, B, A, B, D, EX, 413.png
+Sizuki Soujyuro, C++, C++, A, B-, E-, C++, 414.png
+Kuonji Alice, E, E, A, B+, A++, A+, 415.png
+Hibiki & Chikagi, B, C, C, B, EX, A, 416.png
+Space Ereshkigal, A, A, D, C, A, EX, 417.png
+Mysterious Executor C.I.E.L, C+, B+, C+, EX, A+, A+, 418.png
+Dobrynya Nikitich (Lancer), B, B, A, C, B+, B+, 419.png
+Xu Fu (Avenger), C, E, A, B, A+, B, 420.png
+Golden BB, C, C, B, C, EX, EX, 421.png
+Tenochtitlan (Moon Cancer), A, B, E, A, D, B+, 422.png
+Mysterious Heroine XX (Alter), A+, C+, E-, A+, C, A+, 423.png
+Kishinami Hakuno, C, B-, B, C, B+, EX, 424.png
+Kishinami Hakuno, C, B-, B, C, B+, EX, 425.png
+Kazuradrop, E, C, C, E, B, EX, 426.png
+Tutankhamum, E+, B+, EX, E+, B+, B++, 427.png
+Van Gogh (Miner), C, D, C, B+, B, B, 428.png
